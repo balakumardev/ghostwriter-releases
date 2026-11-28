@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0",
-  "build": 295,
+  "version": "1.0.2",
+  "build": 398,
   "url": "https://ghostwriter.company/download/mac",
-  "sha256": "93139c756e485a94e9547ac755c1ab0ef2761ef09a76b2788f422730022d6144",
-  "size": 1322584,
+  "sha256": "50cc743deda6c9c646d4b6575f477a90108b8eb6d929cd73944b930a74bf5009",
+  "size": 1380198,
   "minOS": "15.0",
-  "releasedAt": "2026-10-30T15:07:29Z",
-  "notes": "First release of the direct-download version of GhostWriter for Mac. Hold Right Option, speak, and let go: your words are typed into the app you're using. Signed with Apple Developer ID and notarized by Apple."
+  "releasedAt": "2026-11-28T18:08:31Z",
+  "notes": "• A dictation you take back (\"never mind\", \"scratch that\") is no longer typed anyway\n• A retried dictation audio piece can no longer be heard twice\n• Never type a spoken editing instruction into your text\n• Keep the menu bar responsive while a dictation is being prepared\n• A dictation that times out can no longer paste text afterwards\n• The background-noise filter is now off unless you turn it on\n• The background-noise filter no longer cuts quiet speech or distorts loud peaks\n• Retry a dictation audio piece that fails to upload instead of losing it\n• Your dictionary words now help the speech recognizer spell them\n• Insert what you said when the AI cleanup comes back empty\n• Stop dropping the last word of a sentence that ends in stop or done"
 }
