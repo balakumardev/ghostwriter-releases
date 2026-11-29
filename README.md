@@ -1,2 +1,2 @@
 # ghostwriter-releases
-Signed and notarized GhostWriter for Mac downloads. Get the app at https://ghostwriter.company
+Signed and notarized gabnote (formerly GhostWriter) for Mac downloads. Get the app at https://gabnote.com
