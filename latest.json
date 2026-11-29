@@ -1,10 +1,10 @@
 {
-  "version": "1.0.2",
-  "build": 398,
-  "url": "https://ghostwriter.company/download/mac",
-  "sha256": "50cc743deda6c9c646d4b6575f477a90108b8eb6d929cd73944b930a74bf5009",
-  "size": 1380198,
+  "version": "1.0.3",
+  "build": 413,
+  "url": "https://gabnote.com/download/mac",
+  "sha256": "3b14256d0296f58988dfa73f5964ef8393183b1207180cfc997bef43b555c86c",
+  "size": 1383435,
   "minOS": "15.0",
-  "releasedAt": "2026-11-28T18:08:31Z",
-  "notes": "• A dictation you take back (\"never mind\", \"scratch that\") is no longer typed anyway\n• A retried dictation audio piece can no longer be heard twice\n• Never type a spoken editing instruction into your text\n• Keep the menu bar responsive while a dictation is being prepared\n• A dictation that times out can no longer paste text afterwards\n• The background-noise filter is now off unless you turn it on\n• The background-noise filter no longer cuts quiet speech or distorts loud peaks\n• Retry a dictation audio piece that fails to upload instead of losing it\n• Your dictionary words now help the speech recognizer spell them\n• Insert what you said when the AI cleanup comes back empty\n• Stop dropping the last word of a sentence that ends in stop or done"
+  "releasedAt": "2026-11-29T17:24:04Z",
+  "notes": "• GhostWriter is now gabnote, same app with a new name\n• Send the front app's name for punctuation, consent v3"
 }
