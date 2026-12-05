@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "build": 427,
+  "version": "1.0.5",
+  "build": 433,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "2aed5cf3f0e901b63b1d3b33ae0097df9ef19c50df888a3021e17527a435221f",
-  "size": 1384187,
+  "sha256": "175bd2cbd0541ab1083fba5a8a49ca4edee9f713607ab2b5f852a29388aca48b",
+  "size": 1409141,
   "minOS": "15.0",
-  "releasedAt": "2026-12-05T13:09:08Z",
-  "notes": "• The menu bar popover shows the gabnote ghost and the settings line up"
+  "releasedAt": "2026-12-05T15:42:15Z",
+  "notes": "• Hold Right Option to dictate or double-press it for hands-free; key combinations are optional in Settings"
 }
