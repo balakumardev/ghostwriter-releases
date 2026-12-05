@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3",
-  "build": 413,
+  "version": "1.0.4",
+  "build": 427,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "3b14256d0296f58988dfa73f5964ef8393183b1207180cfc997bef43b555c86c",
-  "size": 1383435,
+  "sha256": "2aed5cf3f0e901b63b1d3b33ae0097df9ef19c50df888a3021e17527a435221f",
+  "size": 1384187,
   "minOS": "15.0",
-  "releasedAt": "2026-11-29T17:24:04Z",
-  "notes": "• GhostWriter is now gabnote, same app with a new name\n• Send the front app's name for punctuation, consent v3"
+  "releasedAt": "2026-12-05T13:09:08Z",
+  "notes": "• The menu bar popover shows the gabnote ghost and the settings line up"
 }
