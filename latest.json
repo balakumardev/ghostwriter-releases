@@ -1,10 +1,10 @@
 {
   "version": "1.0.5",
-  "build": 433,
+  "build": 464,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "175bd2cbd0541ab1083fba5a8a49ca4edee9f713607ab2b5f852a29388aca48b",
-  "size": 1409141,
+  "sha256": "487bf61a7b5334ac51b4bcd9375120a08fec8fa19712c469ae277fe31deec80f",
+  "size": 1654721,
   "minOS": "15.0",
-  "releasedAt": "2026-12-05T15:42:15Z",
-  "notes": "• Hold Right Option to dictate or double-press it for hands-free; key combinations are optional in Settings"
+  "releasedAt": "2026-12-06T13:55:35Z",
+  "notes": "• The permission text scrolls inside its window, so the Allow button stays on a laptop screen\n• The permission screen no longer says nothing is ever kept, because a failed request's error message can quote part of your text\n• The permission screen says the text on screen around the box, other people's messages included, is sent only if you turn it on\n• The messages around the box you type in are read only if you turn on their own switch in Settings\n• Retry a realtime start that lost its connection once on a fresh one, and stop waiting for a start after 1.5 s\n• Serve the window hint walk in turns, and rank a session the window names where it works above one it only started in\n• Find a Claude Code session that has moved folders, keep a named session for two hours, read the selected row first\n• An editor that has a text cursor is a place to type, for the context reads only\n• The front-app focus fallback feeds only the context read, never insertion\n• Find the focus and the window in apps that answer only one way; ask a thin native app for its tree too\n• Gather context from any app, not a list of apps (nearby text as reply_to, dynamic Claude Code session matching, never-read apps, secure fields, redundant context dropped)\n• Clicking the menu bar icon or the popover works again; the key monitors no longer read a key code from mouse clicks\n• The store build follows only public session, screen and sleep notifications; the session dictionary and its lock key are direct-only\n• Say Right Option is the safest key, read a held key from both key-state tables, use the public console-session constant\n• Review fixes for the shortcut picker and the Permissions tab\n• A command result touches the field only if it is still the one that was read; terminals, redaction, session choice and consent copy\n• Keep a held shortcut key when Accessibility changes, and stop retrying a refused key tap every check\n• A Permissions tab to check and fix what gabnote is allowed to do\n• Press the key you want for push to talk and hands-free, in both builds\n• Send dictionary vocabulary and a context object with cloud refinements"
 }
