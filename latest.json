@@ -1,10 +1,10 @@
 {
   "version": "1.0.5",
-  "build": 464,
+  "build": 480,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "487bf61a7b5334ac51b4bcd9375120a08fec8fa19712c469ae277fe31deec80f",
-  "size": 1654721,
+  "sha256": "aebc8a6af018cb76b0af222616583cd2687ef43cfc1c00d689022c083c47c5c5",
+  "size": 1667190,
   "minOS": "15.0",
-  "releasedAt": "2026-12-06T13:55:35Z",
-  "notes": "• The permission text scrolls inside its window, so the Allow button stays on a laptop screen\n• The permission screen no longer says nothing is ever kept, because a failed request's error message can quote part of your text\n• The permission screen says the text on screen around the box, other people's messages included, is sent only if you turn it on\n• The messages around the box you type in are read only if you turn on their own switch in Settings\n• Retry a realtime start that lost its connection once on a fresh one, and stop waiting for a start after 1.5 s\n• Serve the window hint walk in turns, and rank a session the window names where it works above one it only started in\n• Find a Claude Code session that has moved folders, keep a named session for two hours, read the selected row first\n• An editor that has a text cursor is a place to type, for the context reads only\n• The front-app focus fallback feeds only the context read, never insertion\n• Find the focus and the window in apps that answer only one way; ask a thin native app for its tree too\n• Gather context from any app, not a list of apps (nearby text as reply_to, dynamic Claude Code session matching, never-read apps, secure fields, redundant context dropped)\n• Clicking the menu bar icon or the popover works again; the key monitors no longer read a key code from mouse clicks\n• The store build follows only public session, screen and sleep notifications; the session dictionary and its lock key are direct-only\n• Say Right Option is the safest key, read a held key from both key-state tables, use the public console-session constant\n• Review fixes for the shortcut picker and the Permissions tab\n• A command result touches the field only if it is still the one that was read; terminals, redaction, session choice and consent copy\n• Keep a held shortcut key when Accessibility changes, and stop retrying a refused key tap every check\n• A Permissions tab to check and fix what gabnote is allowed to do\n• Press the key you want for push to talk and hands-free, in both builds\n• Send dictionary vocabulary and a context object with cloud refinements"
+  "releasedAt": "2026-12-06T15:15:13Z",
+  "notes": "• Gabnote now reads the messages around the box you dictate into and your terminal's Claude Code reply by default, so your text fits the conversation; you are asked to agree again, and each can be switched off in Settings\n• When a Claude Code reply is long, gabnote keeps whole words instead of starting in the middle of one\n• Dictation starts quickly again when your Mac has been idle for a while"
 }
