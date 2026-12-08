@@ -1,10 +1,10 @@
 {
   "version": "1.0.5",
-  "build": 480,
+  "build": 486,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "aebc8a6af018cb76b0af222616583cd2687ef43cfc1c00d689022c083c47c5c5",
-  "size": 1667190,
+  "sha256": "67a3271ccc22bbed65cb2432259bd356707b0919cfc0236c9c84aefe234282da",
+  "size": 1674018,
   "minOS": "15.0",
-  "releasedAt": "2026-12-06T15:15:13Z",
-  "notes": "• Gabnote now reads the messages around the box you dictate into and your terminal's Claude Code reply by default, so your text fits the conversation; you are asked to agree again, and each can be switched off in Settings\n• When a Claude Code reply is long, gabnote keeps whole words instead of starting in the middle of one\n• Dictation starts quickly again when your Mac has been idle for a while"
+  "releasedAt": "2026-12-08T07:54:23Z",
+  "notes": "Bug fixes and performance improvements."
 }
