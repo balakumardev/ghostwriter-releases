@@ -1,10 +1,10 @@
 {
   "version": "1.0.5",
-  "build": 527,
+  "build": 533,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "daceacb0e5af837038929045ec25cfef3e5146576818ba65d63dbd33b9aa2c47",
-  "size": 2608055,
+  "sha256": "e7c2c4bda19428f7ca8c7e066258c1257414b600c13e33a5fad78387b942ca91",
+  "size": 2608374,
   "minOS": "15.0",
-  "releasedAt": "2026-12-09T02:19:10Z",
-  "notes": "Bug fixes and performance improvements."
+  "releasedAt": "2026-12-09T11:28:53Z",
+  "notes": "• The privacy notice names Soniox, our second speech-to-text provider, and asks you once more"
 }
