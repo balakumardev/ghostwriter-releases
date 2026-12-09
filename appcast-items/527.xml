@@ -1,0 +1,9 @@
+    <item>
+      <title>gabnote 1.0.5</title>
+      <pubDate>Wed, 09 Dec 2026 02:19:21 +0000</pubDate>
+      <sparkle:version>527</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[Bug fixes and performance improvements.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.5-b527.dmg" length="2608055" type="application/octet-stream" sparkle:edSignature="bpjvraSzNSWZ9Q1iIngGat3yQpTQH3fi3qvRm7MIgat8/WJL4DTGFbBhCmEvUYLqq7n4bBDMIdIQz4mAuDGaDA=="/>
+    </item>

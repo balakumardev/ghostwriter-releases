@@ -1,10 +1,10 @@
 {
   "version": "1.0.5",
-  "build": 486,
+  "build": 527,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "67a3271ccc22bbed65cb2432259bd356707b0919cfc0236c9c84aefe234282da",
-  "size": 1674018,
+  "sha256": "daceacb0e5af837038929045ec25cfef3e5146576818ba65d63dbd33b9aa2c47",
+  "size": 2608055,
   "minOS": "15.0",
-  "releasedAt": "2026-12-08T07:54:23Z",
+  "releasedAt": "2026-12-09T02:19:10Z",
   "notes": "Bug fixes and performance improvements."
 }
