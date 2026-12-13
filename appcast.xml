@@ -6,6 +6,15 @@
     <description>Updates for gabnote for Mac (the direct download).</description>
     <language>en</language>
     <item>
+      <title>gabnote 1.0.7</title>
+      <pubDate>Sun, 13 Dec 2026 14:43:14 +0000</pubDate>
+      <sparkle:version>543</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Faster dictation on networks that routed the API through Europe]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.7-b543.dmg" length="2607798" type="application/octet-stream" sparkle:edSignature="e9jiSH5Yw+tiZ3qLwUNqhK0ZJ/p1SH89nIpyVVfm4RiOkilnDLLjnpOJEKYvQcHb1Eu0uLjHcyd/fc2FvdHVAQ=="/>
+    </item>
+    <item>
       <title>gabnote 1.0.6</title>
       <pubDate>Sun, 13 Dec 2026 10:08:56 +0000</pubDate>
       <sparkle:version>540</sparkle:version>

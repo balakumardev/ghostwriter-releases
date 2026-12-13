@@ -1,10 +1,10 @@
 {
-  "version": "1.0.6",
-  "build": 540,
+  "version": "1.0.7",
+  "build": 543,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "3c50cac57d09ff15528de9d549cd4238871e46d7ca748efb903f02d8e93525db",
-  "size": 2607641,
+  "sha256": "c4ef55437f8de872af39f03bafcdb5d12075342620fcc4c6ebf35a8cf31efa7e",
+  "size": 2607798,
   "minOS": "15.0",
-  "releasedAt": "2026-12-13T10:08:43Z",
-  "notes": "• No low voice confidence warning when the transcript kept a normal pace\n• Push to talk keeps recording when another app starts using the microphone"
+  "releasedAt": "2026-12-13T14:43:00Z",
+  "notes": "• Faster dictation on networks that routed the API through Europe"
 }
