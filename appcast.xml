@@ -6,6 +6,16 @@
     <description>Updates for gabnote for Mac (the direct download).</description>
     <language>en</language>
     <item>
+      <title>gabnote 1.0.6</title>
+      <pubDate>Sun, 13 Dec 2026 10:08:56 +0000</pubDate>
+      <sparkle:version>540</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• No low voice confidence warning when the transcript kept a normal pace
+• Push to talk keeps recording when another app starts using the microphone]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.6-b540.dmg" length="2607641" type="application/octet-stream" sparkle:edSignature="ZlDtWStiHEvYYV6EsbLM5wngXPHmQgjsbfDpa2xspmOEYjg1V8EqbGvDaGkCqLeNALIs1hbskSx+GE0GQwfIBg=="/>
+    </item>
+    <item>
       <title>gabnote 1.0.5</title>
       <pubDate>Wed, 09 Dec 2026 11:29:05 +0000</pubDate>
       <sparkle:version>533</sparkle:version>
