@@ -1,0 +1,9 @@
+    <item>
+      <title>gabnote 1.0.7</title>
+      <pubDate>Sun, 13 Dec 2026 16:09:16 +0000</pubDate>
+      <sparkle:version>544</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Steadier dictation: gabnote now connects through its own domain and switches to a backup route on networks that block it]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.7-b544.dmg" length="2614907" type="application/octet-stream" sparkle:edSignature="2qHEiyGSZE9fDyKT9G81Js0JVKCPoSYvxcu5m2P6trVtQOlckHH5EQlkTcYgRLljIbedZBTEDhjBYlHGvevdDg=="/>
+    </item>
