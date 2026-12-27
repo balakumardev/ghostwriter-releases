@@ -1,10 +1,10 @@
 {
   "version": "1.0.9",
-  "build": 559,
+  "build": 562,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "0b4837201e901bff78324cacba8451bb91d8f42652100abf57c7c33cbbb6f42a",
-  "size": 3074281,
+  "sha256": "4e04f6541e005e030cf76e1b20314633a49b0766c5f115e34fa60d4cbcba761c",
+  "size": 3146640,
   "minOS": "15.0",
-  "releasedAt": "2026-12-27T06:06:23Z",
-  "notes": "• Isolate voice behind background noise and music, and lower speaker audio while dictating"
+  "releasedAt": "2026-12-27T06:56:00Z",
+  "notes": "• Redesign popover and settings into Quiet Signal Studio UI"
 }

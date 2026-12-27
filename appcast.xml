@@ -7,6 +7,15 @@
     <language>en</language>
     <item>
       <title>gabnote 1.0.9</title>
+      <pubDate>Sun, 27 Dec 2026 06:56:17 +0000</pubDate>
+      <sparkle:version>562</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Redesign popover and settings into Quiet Signal Studio UI]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b562.dmg" length="3146640" type="application/octet-stream" sparkle:edSignature="7KeF5V/oDG4CYLLwXJe2Pxm7yZusWwMC/VaPTsFBTFN0/URcAZAUcuCTo1zOOq3ylD4JimvywSszcNPvc6S+Aw=="/>
+    </item>
+    <item>
+      <title>gabnote 1.0.9</title>
       <pubDate>Sun, 27 Dec 2026 06:06:39 +0000</pubDate>
       <sparkle:version>559</sparkle:version>
       <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
@@ -41,15 +50,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description sparkle:format="plain-text"><![CDATA[• Steadier dictation: gabnote now connects through its own domain and switches to a backup route on networks that block it]]></description>
       <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.7-b544.dmg" length="2614907" type="application/octet-stream" sparkle:edSignature="2qHEiyGSZE9fDyKT9G81Js0JVKCPoSYvxcu5m2P6trVtQOlckHH5EQlkTcYgRLljIbedZBTEDhjBYlHGvevdDg=="/>
-    </item>
-    <item>
-      <title>gabnote 1.0.7</title>
-      <pubDate>Sun, 13 Dec 2026 14:43:14 +0000</pubDate>
-      <sparkle:version>543</sparkle:version>
-      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[• Faster dictation on networks that routed the API through Europe]]></description>
-      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.7-b543.dmg" length="2607798" type="application/octet-stream" sparkle:edSignature="e9jiSH5Yw+tiZ3qLwUNqhK0ZJ/p1SH89nIpyVVfm4RiOkilnDLLjnpOJEKYvQcHb1Eu0uLjHcyd/fc2FvdHVAQ=="/>
     </item>
   </channel>
 </rss>
