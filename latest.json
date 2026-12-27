@@ -1,10 +1,10 @@
 {
-  "version": "1.0.8",
-  "build": 549,
+  "version": "1.0.9",
+  "build": 555,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "cfb7614524cd3091216790bd6df8cb1cbd96839b8e3fef2af6de81e8b3b994bd",
-  "size": 2963933,
+  "sha256": "981ccc52ad0a6baef7ee24fd5f49178a74c2777698ad538d1f4c6a8b6396c614",
+  "size": 3057778,
   "minOS": "15.0",
-  "releasedAt": "2026-12-27T03:44:28Z",
-  "notes": "• Track ScratchpadView.swift excluded by global scratchpad/ ignore\n• Steadier dictation: gabnote now connects through its own domain and switches to a backup route on networks that block it"
+  "releasedAt": "2026-12-27T05:23:03Z",
+  "notes": "• Revamp Settings UI and add visual app picker for exclusions & app tones"
 }

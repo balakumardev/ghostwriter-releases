@@ -6,6 +6,15 @@
     <description>Updates for gabnote for Mac (the direct download).</description>
     <language>en</language>
     <item>
+      <title>gabnote 1.0.9</title>
+      <pubDate>Sun, 27 Dec 2026 05:23:20 +0000</pubDate>
+      <sparkle:version>555</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Revamp Settings UI and add visual app picker for exclusions & app tones]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b555.dmg" length="3057778" type="application/octet-stream" sparkle:edSignature="vISAxZtUzsGbNXhV8VN4tJDR4khJc6mHz35/hR5Cfszla7b0RbyglgUNfRcIliveFmuUbYj1FCXkZPONgkljBg=="/>
+    </item>
+    <item>
       <title>gabnote 1.0.8</title>
       <pubDate>Sun, 27 Dec 2026 03:44:43 +0000</pubDate>
       <sparkle:version>549</sparkle:version>
@@ -42,15 +51,6 @@
       <description sparkle:format="plain-text"><![CDATA[• No low voice confidence warning when the transcript kept a normal pace
 • Push to talk keeps recording when another app starts using the microphone]]></description>
       <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.6-b540.dmg" length="2607641" type="application/octet-stream" sparkle:edSignature="ZlDtWStiHEvYYV6EsbLM5wngXPHmQgjsbfDpa2xspmOEYjg1V8EqbGvDaGkCqLeNALIs1hbskSx+GE0GQwfIBg=="/>
-    </item>
-    <item>
-      <title>gabnote 1.0.5</title>
-      <pubDate>Wed, 09 Dec 2026 11:29:05 +0000</pubDate>
-      <sparkle:version>533</sparkle:version>
-      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[• The privacy notice names Soniox, our second speech-to-text provider, and asks you once more]]></description>
-      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.5-b533.dmg" length="2608374" type="application/octet-stream" sparkle:edSignature="31IhvlXQ2vXaksdS5LFSqowkp/ogazQA8gHhBUWK7pVCkBflycUa93xRtgr1x6K4JSiuo2M/Uk1BKEKVZfSCAg=="/>
     </item>
   </channel>
 </rss>

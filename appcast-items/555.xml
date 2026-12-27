@@ -1,0 +1,9 @@
+    <item>
+      <title>gabnote 1.0.9</title>
+      <pubDate>Sun, 27 Dec 2026 05:23:20 +0000</pubDate>
+      <sparkle:version>555</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Revamp Settings UI and add visual app picker for exclusions & app tones]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b555.dmg" length="3057778" type="application/octet-stream" sparkle:edSignature="vISAxZtUzsGbNXhV8VN4tJDR4khJc6mHz35/hR5Cfszla7b0RbyglgUNfRcIliveFmuUbYj1FCXkZPONgkljBg=="/>
+    </item>
