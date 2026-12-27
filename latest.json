@@ -1,10 +1,10 @@
 {
   "version": "1.0.9",
-  "build": 567,
+  "build": 568,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "572a1fda511ecb760264a6ffb2577e7b1039947cab9555ae9d8ed4392c524d3d",
-  "size": 3150622,
+  "sha256": "0eca4fd04e531868e94165d82b01c6de1c117f73f1dfb0c8a0a16b59813b6686",
+  "size": 3164983,
   "minOS": "15.0",
-  "releasedAt": "2026-12-27T08:58:57Z",
-  "notes": "• Keep audio ducking and diagnostic HAL queries off idle recording startup\n• Prevent duplicate gabnote instances across DMG and App Store/Debug builds"
+  "releasedAt": "2026-12-27T09:24:35Z",
+  "notes": "• Restore clipboard after pasting and copy with a notice when focus is lost"
 }
