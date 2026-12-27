@@ -1,10 +1,10 @@
 {
   "version": "1.0.9",
-  "build": 555,
+  "build": 559,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "981ccc52ad0a6baef7ee24fd5f49178a74c2777698ad538d1f4c6a8b6396c614",
-  "size": 3057778,
+  "sha256": "0b4837201e901bff78324cacba8451bb91d8f42652100abf57c7c33cbbb6f42a",
+  "size": 3074281,
   "minOS": "15.0",
-  "releasedAt": "2026-12-27T05:23:03Z",
-  "notes": "• Revamp Settings UI and add visual app picker for exclusions & app tones"
+  "releasedAt": "2026-12-27T06:06:23Z",
+  "notes": "• Isolate voice behind background noise and music, and lower speaker audio while dictating"
 }

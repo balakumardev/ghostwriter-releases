@@ -7,6 +7,15 @@
     <language>en</language>
     <item>
       <title>gabnote 1.0.9</title>
+      <pubDate>Sun, 27 Dec 2026 06:06:39 +0000</pubDate>
+      <sparkle:version>559</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Isolate voice behind background noise and music, and lower speaker audio while dictating]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b559.dmg" length="3074281" type="application/octet-stream" sparkle:edSignature="NYe4Py/gMV33MJ0wARFpVTSjNkN7XAN503NRkaPqTNiMWFDyuBxhSU4z3iRHYfUfkn/g1hIwQ3I17J0vYTdbBA=="/>
+    </item>
+    <item>
+      <title>gabnote 1.0.9</title>
       <pubDate>Sun, 27 Dec 2026 05:23:20 +0000</pubDate>
       <sparkle:version>555</sparkle:version>
       <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
@@ -41,16 +50,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description sparkle:format="plain-text"><![CDATA[• Faster dictation on networks that routed the API through Europe]]></description>
       <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.7-b543.dmg" length="2607798" type="application/octet-stream" sparkle:edSignature="e9jiSH5Yw+tiZ3qLwUNqhK0ZJ/p1SH89nIpyVVfm4RiOkilnDLLjnpOJEKYvQcHb1Eu0uLjHcyd/fc2FvdHVAQ=="/>
-    </item>
-    <item>
-      <title>gabnote 1.0.6</title>
-      <pubDate>Sun, 13 Dec 2026 10:08:56 +0000</pubDate>
-      <sparkle:version>540</sparkle:version>
-      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[• No low voice confidence warning when the transcript kept a normal pace
-• Push to talk keeps recording when another app starts using the microphone]]></description>
-      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.6-b540.dmg" length="2607641" type="application/octet-stream" sparkle:edSignature="ZlDtWStiHEvYYV6EsbLM5wngXPHmQgjsbfDpa2xspmOEYjg1V8EqbGvDaGkCqLeNALIs1hbskSx+GE0GQwfIBg=="/>
     </item>
   </channel>
 </rss>

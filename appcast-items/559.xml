@@ -1,0 +1,9 @@
+    <item>
+      <title>gabnote 1.0.9</title>
+      <pubDate>Sun, 27 Dec 2026 06:06:39 +0000</pubDate>
+      <sparkle:version>559</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Isolate voice behind background noise and music, and lower speaker audio while dictating]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b559.dmg" length="3074281" type="application/octet-stream" sparkle:edSignature="NYe4Py/gMV33MJ0wARFpVTSjNkN7XAN503NRkaPqTNiMWFDyuBxhSU4z3iRHYfUfkn/g1hIwQ3I17J0vYTdbBA=="/>
+    </item>
