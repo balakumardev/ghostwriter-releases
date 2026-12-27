@@ -1,0 +1,9 @@
+    <item>
+      <title>gabnote 1.0.9</title>
+      <pubDate>Sun, 27 Dec 2026 07:12:07 +0000</pubDate>
+      <sparkle:version>563</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Remove slow AUVoiceIO toggle on recording start and stop]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b563.dmg" length="3143236" type="application/octet-stream" sparkle:edSignature="zOvdjOyUwCAjO6Wz3KKbTA2ZPGNagZYpdtMiv3Spk1vDa4C0RPwsHHiSixdOK47j+/DfaqE/W5RLWQZJ+k5hCQ=="/>
+    </item>

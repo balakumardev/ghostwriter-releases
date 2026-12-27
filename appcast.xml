@@ -7,6 +7,15 @@
     <language>en</language>
     <item>
       <title>gabnote 1.0.9</title>
+      <pubDate>Sun, 27 Dec 2026 07:12:07 +0000</pubDate>
+      <sparkle:version>563</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Remove slow AUVoiceIO toggle on recording start and stop]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b563.dmg" length="3143236" type="application/octet-stream" sparkle:edSignature="zOvdjOyUwCAjO6Wz3KKbTA2ZPGNagZYpdtMiv3Spk1vDa4C0RPwsHHiSixdOK47j+/DfaqE/W5RLWQZJ+k5hCQ=="/>
+    </item>
+    <item>
+      <title>gabnote 1.0.9</title>
       <pubDate>Sun, 27 Dec 2026 06:56:17 +0000</pubDate>
       <sparkle:version>562</sparkle:version>
       <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
@@ -41,15 +50,6 @@
       <description sparkle:format="plain-text"><![CDATA[• Track ScratchpadView.swift excluded by global scratchpad/ ignore
 • Steadier dictation: gabnote now connects through its own domain and switches to a backup route on networks that block it]]></description>
       <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.8-b549.dmg" length="2963933" type="application/octet-stream" sparkle:edSignature="KHoPLAEGtBiRBcVO5HVhgm5SgHFXvQY8pLQZCFd8ijDoQk7pUxxcMbfZH2uDAoTBbzELSx2dU3sFJpa5dqMiCg=="/>
-    </item>
-    <item>
-      <title>gabnote 1.0.7</title>
-      <pubDate>Sun, 13 Dec 2026 16:09:16 +0000</pubDate>
-      <sparkle:version>544</sparkle:version>
-      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[• Steadier dictation: gabnote now connects through its own domain and switches to a backup route on networks that block it]]></description>
-      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.7-b544.dmg" length="2614907" type="application/octet-stream" sparkle:edSignature="2qHEiyGSZE9fDyKT9G81Js0JVKCPoSYvxcu5m2P6trVtQOlckHH5EQlkTcYgRLljIbedZBTEDhjBYlHGvevdDg=="/>
     </item>
   </channel>
 </rss>

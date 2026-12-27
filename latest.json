@@ -1,10 +1,10 @@
 {
   "version": "1.0.9",
-  "build": 562,
+  "build": 563,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "4e04f6541e005e030cf76e1b20314633a49b0766c5f115e34fa60d4cbcba761c",
-  "size": 3146640,
+  "sha256": "f01d888b9db0938555358dd54c6008c6c3daff3e26030257e6358f42c5e7c0a7",
+  "size": 3143236,
   "minOS": "15.0",
-  "releasedAt": "2026-12-27T06:56:00Z",
-  "notes": "• Redesign popover and settings into Quiet Signal Studio UI"
+  "releasedAt": "2026-12-27T07:11:51Z",
+  "notes": "• Remove slow AUVoiceIO toggle on recording start and stop"
 }
