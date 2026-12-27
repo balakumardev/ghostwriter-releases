@@ -7,6 +7,16 @@
     <language>en</language>
     <item>
       <title>gabnote 1.0.9</title>
+      <pubDate>Sun, 27 Dec 2026 08:59:15 +0000</pubDate>
+      <sparkle:version>567</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Keep audio ducking and diagnostic HAL queries off idle recording startup
+• Prevent duplicate gabnote instances across DMG and App Store/Debug builds]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b567.dmg" length="3150622" type="application/octet-stream" sparkle:edSignature="+LqiB1QD2NO7ojmdJdiNWcOxhmIS9+0/cxdNpfljp2ttAG8GyeX5BRIOqe+BOxHp0JgEgbxj9zCnmhvloEcFCA=="/>
+    </item>
+    <item>
+      <title>gabnote 1.0.9</title>
       <pubDate>Sun, 27 Dec 2026 07:12:07 +0000</pubDate>
       <sparkle:version>563</sparkle:version>
       <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
@@ -40,16 +50,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description sparkle:format="plain-text"><![CDATA[• Revamp Settings UI and add visual app picker for exclusions & app tones]]></description>
       <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b555.dmg" length="3057778" type="application/octet-stream" sparkle:edSignature="vISAxZtUzsGbNXhV8VN4tJDR4khJc6mHz35/hR5Cfszla7b0RbyglgUNfRcIliveFmuUbYj1FCXkZPONgkljBg=="/>
-    </item>
-    <item>
-      <title>gabnote 1.0.8</title>
-      <pubDate>Sun, 27 Dec 2026 03:44:43 +0000</pubDate>
-      <sparkle:version>549</sparkle:version>
-      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[• Track ScratchpadView.swift excluded by global scratchpad/ ignore
-• Steadier dictation: gabnote now connects through its own domain and switches to a backup route on networks that block it]]></description>
-      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.8-b549.dmg" length="2963933" type="application/octet-stream" sparkle:edSignature="KHoPLAEGtBiRBcVO5HVhgm5SgHFXvQY8pLQZCFd8ijDoQk7pUxxcMbfZH2uDAoTBbzELSx2dU3sFJpa5dqMiCg=="/>
     </item>
   </channel>
 </rss>

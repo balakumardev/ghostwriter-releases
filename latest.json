@@ -1,10 +1,10 @@
 {
   "version": "1.0.9",
-  "build": 563,
+  "build": 567,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "f01d888b9db0938555358dd54c6008c6c3daff3e26030257e6358f42c5e7c0a7",
-  "size": 3143236,
+  "sha256": "572a1fda511ecb760264a6ffb2577e7b1039947cab9555ae9d8ed4392c524d3d",
+  "size": 3150622,
   "minOS": "15.0",
-  "releasedAt": "2026-12-27T07:11:51Z",
-  "notes": "• Remove slow AUVoiceIO toggle on recording start and stop"
+  "releasedAt": "2026-12-27T08:58:57Z",
+  "notes": "• Keep audio ducking and diagnostic HAL queries off idle recording startup\n• Prevent duplicate gabnote instances across DMG and App Store/Debug builds"
 }

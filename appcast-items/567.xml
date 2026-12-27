@@ -1,0 +1,10 @@
+    <item>
+      <title>gabnote 1.0.9</title>
+      <pubDate>Sun, 27 Dec 2026 08:59:15 +0000</pubDate>
+      <sparkle:version>567</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Keep audio ducking and diagnostic HAL queries off idle recording startup
+• Prevent duplicate gabnote instances across DMG and App Store/Debug builds]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b567.dmg" length="3150622" type="application/octet-stream" sparkle:edSignature="+LqiB1QD2NO7ojmdJdiNWcOxhmIS9+0/cxdNpfljp2ttAG8GyeX5BRIOqe+BOxHp0JgEgbxj9zCnmhvloEcFCA=="/>
+    </item>
