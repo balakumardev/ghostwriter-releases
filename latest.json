@@ -1,10 +1,10 @@
 {
   "version": "1.0.9",
-  "build": 568,
+  "build": 569,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "0eca4fd04e531868e94165d82b01c6de1c117f73f1dfb0c8a0a16b59813b6686",
-  "size": 3164983,
+  "sha256": "5fec9f446e82968f396febf326ee8b15ee147836696c0f3e6eecc4a5c34ae6d9",
+  "size": 3134937,
   "minOS": "15.0",
-  "releasedAt": "2026-12-27T09:24:35Z",
-  "notes": "• Restore clipboard after pasting and copy with a notice when focus is lost"
+  "releasedAt": "2026-12-28T10:02:07Z",
+  "notes": "• Rebuild AVAudioEngine after audio device changes and format errors"
 }

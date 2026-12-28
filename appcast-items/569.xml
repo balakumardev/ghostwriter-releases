@@ -1,0 +1,9 @@
+    <item>
+      <title>gabnote 1.0.9</title>
+      <pubDate>Mon, 28 Dec 2026 10:02:25 +0000</pubDate>
+      <sparkle:version>569</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Rebuild AVAudioEngine after audio device changes and format errors]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b569.dmg" length="3134937" type="application/octet-stream" sparkle:edSignature="BtR/v9Cnv4hZulL7P7PRieQWwfrZBkbZ4IEm+hxXxgjodHyPx53Rl87Pj1NNx0ucXIHbJyom4Al/mTuP5nLbCA=="/>
+    </item>
