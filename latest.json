@@ -1,10 +1,10 @@
 {
   "version": "1.0.9",
-  "build": 569,
+  "build": 572,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "5fec9f446e82968f396febf326ee8b15ee147836696c0f3e6eecc4a5c34ae6d9",
-  "size": 3134937,
+  "sha256": "86085e429a30278d0e0d16c256336538a57d88d1ed8a9b2c9541ec5efd7092b4",
+  "size": 3102196,
   "minOS": "15.0",
-  "releasedAt": "2026-12-28T10:02:07Z",
-  "notes": "• Rebuild AVAudioEngine after audio device changes and format errors"
+  "releasedAt": "2026-12-29T06:51:53Z",
+  "notes": "• Redesign popover and settings into Native macOS Craft UI"
 }
