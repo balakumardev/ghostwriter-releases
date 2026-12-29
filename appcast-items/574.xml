@@ -1,0 +1,9 @@
+    <item>
+      <title>gabnote 1.0.9</title>
+      <pubDate>Tue, 29 Dec 2026 12:40:22 +0000</pubDate>
+      <sparkle:version>574</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Hide the Settings window titlebar text so it no longer overlaps the sidebar]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b574.dmg" length="3134615" type="application/octet-stream" sparkle:edSignature="/NzAwKdyC+1arUcDa/1JGXra9gnMb6UP7mBji0tW5v7aOHfmh3+N/hV9tZquLbJyPq5LtQIANOM0Avh3P3Q9Bg=="/>
+    </item>

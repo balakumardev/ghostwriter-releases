@@ -1,10 +1,10 @@
 {
   "version": "1.0.9",
-  "build": 572,
+  "build": 574,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "86085e429a30278d0e0d16c256336538a57d88d1ed8a9b2c9541ec5efd7092b4",
-  "size": 3102196,
+  "sha256": "4693c43bd3b47d85425a037e371e804e4bbfd58da5ded7856d82550c70b29fe5",
+  "size": 3134615,
   "minOS": "15.0",
-  "releasedAt": "2026-12-29T06:51:53Z",
-  "notes": "• Redesign popover and settings into Native macOS Craft UI"
+  "releasedAt": "2026-12-29T12:40:00Z",
+  "notes": "• Hide the Settings window titlebar text so it no longer overlaps the sidebar"
 }
