@@ -1,10 +1,10 @@
 {
   "version": "1.0.9",
-  "build": 574,
+  "build": 575,
   "url": "https://gabnote.com/download/mac",
-  "sha256": "4693c43bd3b47d85425a037e371e804e4bbfd58da5ded7856d82550c70b29fe5",
-  "size": 3134615,
+  "sha256": "ebc14151f3783a84dc89753ba911fa5d43d1eca7268b0bb62349bd933bbb39c8",
+  "size": 3137011,
   "minOS": "15.0",
-  "releasedAt": "2026-12-29T12:40:00Z",
-  "notes": "• Hide the Settings window titlebar text so it no longer overlaps the sidebar"
+  "releasedAt": "2026-12-30T06:44:33Z",
+  "notes": "• Keep push-to-talk recording when other apps disturb modifier flags"
 }

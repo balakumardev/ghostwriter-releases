@@ -7,6 +7,15 @@
     <language>en</language>
     <item>
       <title>gabnote 1.0.9</title>
+      <pubDate>Wed, 30 Dec 2026 06:44:51 +0000</pubDate>
+      <sparkle:version>575</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[• Keep push-to-talk recording when other apps disturb modifier flags]]></description>
+      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b575.dmg" length="3137011" type="application/octet-stream" sparkle:edSignature="x6bHhmh5f/ybRPH/LgaZ/EUESP4Ba08DybgxWL2owFK7K3HzI8wPWJpkokpWdftj11ybIvjA7ji98rBl8pgLCQ=="/>
+    </item>
+    <item>
+      <title>gabnote 1.0.9</title>
       <pubDate>Tue, 29 Dec 2026 12:40:22 +0000</pubDate>
       <sparkle:version>574</sparkle:version>
       <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
@@ -40,16 +49,6 @@
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description sparkle:format="plain-text"><![CDATA[• Restore clipboard after pasting and copy with a notice when focus is lost]]></description>
       <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b568.dmg" length="3164983" type="application/octet-stream" sparkle:edSignature="XsKOcLxgA+nSMzxm2KcXSQEU97ji6sY5VHLMaf3z1BslctyMMqg9c/LfpiziMrogE8DL2uoaoMGBcpyu4Ji6CQ=="/>
-    </item>
-    <item>
-      <title>gabnote 1.0.9</title>
-      <pubDate>Sun, 27 Dec 2026 08:59:15 +0000</pubDate>
-      <sparkle:version>567</sparkle:version>
-      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[• Keep audio ducking and diagnostic HAL queries off idle recording startup
-• Prevent duplicate gabnote instances across DMG and App Store/Debug builds]]></description>
-      <enclosure url="https://raw.githubusercontent.com/balakumardev/ghostwriter-releases/main/archive/gabnote-1.0.9-b567.dmg" length="3150622" type="application/octet-stream" sparkle:edSignature="+LqiB1QD2NO7ojmdJdiNWcOxhmIS9+0/cxdNpfljp2ttAG8GyeX5BRIOqe+BOxHp0JgEgbxj9zCnmhvloEcFCA=="/>
     </item>
   </channel>
 </rss>
